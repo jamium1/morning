@@ -22,6 +22,17 @@ Build today's edition of Jamie's Daily Paper (formerly "morning brief") (Austral
 ## Planner and Gantt: re-read every run (Jamie, 2 Dec 2026)
 Never reuse planner items from an earlier edition or from memory: Jamie edits the planner. Every DAILY/UPDATE run, re-read the Slides planner (1kZxkinmUxE4ECPHmpZFh0PD9NlLKBTiaJg4qSDfXkII, term table on slide g3db09365aca_0_6) with mcp__Google_Slides__read_slide_page, fields ["pageElements(objectId,table.tableRows.tableCells.text.textElements.textRun(content,style.foregroundColor))"], then run `python3 banks/planner_dump.py <saved result path>` (adjust the row range in the script to the current and next two weeks). Build "today" and "coming" from that output plus the calendar, and check the Gantt sheet's current tab for due dates. Items Jamie has deleted must disappear. Planner shorthand: "Resch. X" means a reminder to RESCHEDULE X (a to-do), not that X has been rescheduled; show it as "Reschedule X".
 
+## Latin Extension unseen format (Jamie, 3 Dec 2026; from the 2026 JRAHS Latin Ext Assessment 1, Section II)
+While Continuers is paused, the daily unseen is a Latin Extension unseen in this exam format (15 marks total):
+- An italic one-line English scene-setter (descriptive title), then the Latin passage (about 9–12 lines of elegiac couplets, Catullus 65–116 not in the prescribed set 72, 76, 85, 87, 107; later Propertius/Ovid when Jamie's course moves on), with line numbers and the source.
+- A short gloss list for rare words only (dictionaries are allowed in the exam).
+- An English translation GIVEN for the last 2–3 lines ("Here is a translation of lines X–Y").
+- The note: translations are assessed on understanding of English–Latin structure, accurate and idiomatic meaning, and understanding of the genre's content and style.
+- (a) Translate lines A–B (the rest) into ENGLISH (10 marks).
+- (b) Explain how [author] uses ONE poetic technique to enhance his message (2 marks).
+- (c) Outline THREE ways this extract is thematically and/or stylistically similar or different to your prescribed text (Catullus' elegies) (3 marks).
+Model answers: a model translation with watch-points, then example answers for (b) and (c). Never ask scansion questions.
+
 ## Paused subjects (Jamie, 30 Nov 2026)
 - From the Wed 2 Dec edition onward, DROP the "Ext 2 Maths" and "Latin Continuers" blocks entirely (no carried-over or new questions) until Jamie says to bring them back (probably next term). The daily Latin unseen is Latin Extension (Catullus) only while Continuers is paused. Everything else (Latin Extension, English, Physics olympiad, chess, crossword, journal) carries on as normal.
 
