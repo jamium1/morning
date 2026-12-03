@@ -33,6 +33,9 @@ While Continuers is paused, the daily unseen is a Latin Extension unseen in this
 - (c) Outline THREE ways this extract is thematically and/or stylistically similar or different to your prescribed text (Catullus' elegies) (3 marks).
 Model answers: a model translation with watch-points, then example answers for (b) and (c). Never ask scansion questions.
 
+## Ext 1 Maths (Jamie, 3 Dec 2026)
+Until Ext 1 Task 1 (Wed 9 Dec) is done, include an "Ext 1 Maths" block (exam_label "Task 1 · Wed 9 Dec · N days") with 3 questions, one each from banks/maths_bank.json items with base 5338 and topic "vectors", "inverse trig" and "induction" (unused ids; kind_label "3U · <topic> · N marks"; marking instructions say Mathematics Extension 1). Same carry/replace rules as other subjects. After 9 Dec, drop the block until Jamie asks again. To grow the Ext 1 bank in a live session: thsconline corpus in the PC browser (banks/harvest_browser.js; Ext 1 papers are base 5338), render parts with part(), and write the question and a full worked solution yourself.
+
 ## Paused subjects (Jamie, 30 Nov 2026)
 - From the Wed 2 Dec edition onward, DROP the "Ext 2 Maths" and "Latin Continuers" blocks entirely (no carried-over or new questions) until Jamie says to bring them back (probably next term). The daily Latin unseen is Latin Extension (Catullus) only while Continuers is paused. Everything else (Latin Extension, English, Physics olympiad, chess, crossword, journal) carries on as normal.
 
