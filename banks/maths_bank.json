@@ -348,7 +348,8 @@
    "topic": "inverse trig",
    "marks": 2,
    "q": "Solve $5\\cos\\left(x+\\tan^{-1}\\frac43\\right)=0.5$ for $0\\le x\\le2\\pi$, correct to 2 decimal places.",
-   "sol": "$\\cos(x+\\alpha)=0.1$ with $\\alpha=\\tan^{-1}\\frac43\\approx0.9273$, and $x+\\alpha\\in[\\alpha,2\\pi+\\alpha]$.<br>$x+\\alpha=\\cos^{-1}0.1\\approx1.4706$ or $2\\pi-1.4706\\approx4.8126$.<br>So $x\\approx0.54$ or $x\\approx3.89$."
+   "sol": "$\\cos(x+\\alpha)=0.1$ with $\\alpha=\\tan^{-1}\\frac43\\approx0.9273$, and $x+\\alpha\\in[\\alpha,2\\pi+\\alpha]$.<br>$x+\\alpha=\\cos^{-1}0.1\\approx1.4706$ or $2\\pi-1.4706\\approx4.8126$.<br>So $x\\approx0.54$ or $x\\approx3.89$.",
+   "calculus": false
   },
   {
    "id": "ASC25-11e",
@@ -780,7 +781,8 @@
    "marks": 3,
    "q": "Find the $y$-intercept of the tangent to $y=x^2\\sin^{-1}x$ at the point $\\left(\\dfrac12,\\dfrac\\pi{24}\\right)$.",
    "sol": "$y'=2x\\sin^{-1}x+\\frac{x^2}{\\sqrt{1-x^2}}$. At $x=\\frac12$: $m=\\frac\\pi6+\\frac{1/4}{\\sqrt3/2}=\\frac\\pi6+\\frac{\\sqrt3}6$.<br>$y$-intercept $=\\frac\\pi{24}-\\frac12m=\\frac\\pi{24}-\\frac\\pi{12}-\\frac{\\sqrt3}{12}=-\\frac\\pi{24}-\\frac{\\sqrt3}{12}$.",
-   "field": "Barker+2025+w.+sol"
+   "field": "Barker+2025+w.+sol",
+   "calculus": true
   },
   {
    "id": "ASC25-16c",
@@ -960,7 +962,8 @@
    "marks": 4,
    "q": "(i) Show that $\\sec\\left(2\\sin^{-1}x\\right)$ can be expressed as $\\dfrac1{1-2x^2}$. <b>[2]</b><br>(ii) Hence, or otherwise, solve $\\sec\\left(2\\sin^{-1}x\\right)=-2$. <b>[2]</b>",
    "sol": "(i) Let $\\alpha=\\sin^{-1}x$. Then $\\cos2\\alpha=1-2\\sin^2\\alpha=1-2x^2$, so $\\sec2\\alpha=\\frac1{1-2x^2}$.<br>(ii) $1-2x^2=-\\frac12\\Rightarrow x^2=\\frac34\\Rightarrow x=\\pm\\frac{\\sqrt3}2$. Check $x=\\frac{\\sqrt3}2$: $2\\cdot\\frac\\pi3=\\frac{2\\pi}3$ and $\\sec\\frac{2\\pi}3=-2$ ✓. Since sec is even, $x=-\\frac{\\sqrt3}2$ also works.",
-   "field": "Blacktown+Boys+2022+w.+sol"
+   "field": "Blacktown+Boys+2022+w.+sol",
+   "calculus": false
   },
   {
    "id": "SGHS23E1-c",
@@ -972,7 +975,8 @@
    "marks": 2,
    "q": "Find the exact value of $\\cos^{-1}\\left(\\sin\\dfrac{4\\pi}3\\right)$.",
    "sol": "$\\sin\\frac{4\\pi}3=-\\frac{\\sqrt3}2$, and $\\cos^{-1}\\left(-\\frac{\\sqrt3}2\\right)=\\pi-\\frac\\pi6=\\frac{5\\pi}6$.",
-   "field": "St+George+Girls+2023+w.+sol"
+   "field": "St+George+Girls+2023+w.+sol",
+   "calculus": false
   },
   {
    "id": "SGG26E1-14a",
@@ -984,7 +988,8 @@
    "marks": 2,
    "q": "Solve for $x$: $\\sin^{-1}x-\\cos^{-1}x=\\dfrac\\pi6$.",
    "sol": "Use $\\cos^{-1}x=\\frac\\pi2-\\sin^{-1}x$: $2\\sin^{-1}x-\\frac\\pi2=\\frac\\pi6\\Rightarrow\\sin^{-1}x=\\frac\\pi3\\Rightarrow x=\\frac{\\sqrt3}2$.",
-   "field": "St+George+Girls+2026+w.+sol"
+   "field": "St+George+Girls+2026+w.+sol",
+   "calculus": false
   },
   {
    "id": "NSB23E1-11c",
@@ -996,7 +1001,8 @@
    "marks": 2,
    "q": "By using the substitution $u=\\tan^{-1}x$, find $\\displaystyle\\int\\frac{e^{\\tan^{-1}x}}{1+x^2}\\,dx$.",
    "sol": "$du=\\frac{dx}{1+x^2}$, so the integral is $\\int e^u\\,du=e^{\\tan^{-1}x}+C$.",
-   "field": "North+Sydney+Boys+2023+w.+sol"
+   "field": "North+Sydney+Boys+2023+w.+sol",
+   "calculus": true
   },
   {
    "id": "NSB24E1-11b",
@@ -1008,7 +1014,8 @@
    "marks": 2,
    "q": "Find the exact value of $\\sin\\left(2\\cos^{-1}\\dfrac23\\right)$.",
    "sol": "Let $\\theta=\\cos^{-1}\\frac23\\in[0,\\pi]$, so $\\sin\\theta=\\frac{\\sqrt5}3$. Then $\\sin2\\theta=2\\cdot\\frac{\\sqrt5}3\\cdot\\frac23=\\frac{4\\sqrt5}9$.",
-   "field": "North+Sydney+Boys+2024+w.+sol"
+   "field": "North+Sydney+Boys+2024+w.+sol",
+   "calculus": false
   },
   {
    "id": "ASC21E1-14b",
@@ -1349,7 +1356,8 @@
    "marks": 3,
    "q": "Find the equation of the tangent to the curve $f(x)=\\sin^{-1}(2x)-\\sqrt{1-4x^2}$ at the point where $x=0$.",
    "sol": "$f(0)=0-1=-1$. $f'(x)=\\frac2{\\sqrt{1-4x^2}}+\\frac{4x}{\\sqrt{1-4x^2}}$, so $f'(0)=2$.<br>Tangent: $y=2x-1$.",
-   "course": "Ext 1"
+   "course": "Ext 1",
+   "calculus": true
   },
   {
    "id": "BBH25E1-11a",
@@ -1362,7 +1370,8 @@
    "marks": 3,
    "q": "(i) Given that $f(x)=e^x\\cos^{-1}(2x)$, find $f'(x)$. <b>[2]</b><br>(ii) Find the exact gradient of the tangent to $y=f(x)$ where it crosses the $y$-axis. <b>[1]</b>",
    "sol": "(i) $f'(x)=e^x\\cos^{-1}(2x)-\\frac{2e^x}{\\sqrt{1-4x^2}}$.<br>(ii) $f'(0)=\\frac\\pi2-2$.",
-   "course": "Ext 1"
+   "course": "Ext 1",
+   "calculus": true
   },
   {
    "id": "HURL24E1-13b",
@@ -1375,7 +1384,8 @@
    "marks": 4,
    "q": "(i) Show that $\\dfrac{d}{dx}\\left[\\sin^{-1}(2x-1)\\right]=\\dfrac1{\\sqrt{x-x^2}}$. <b>[2]</b><br>(ii) Hence, or otherwise, show that $\\displaystyle\\int_{3/4}^{1}\\frac{dx}{\\sqrt{x-x^2}}=\\frac\\pi3$. <b>[2]</b>",
    "sol": "(i) $\\frac{2}{\\sqrt{1-(2x-1)^2}}=\\frac2{\\sqrt{4x-4x^2}}=\\frac1{\\sqrt{x-x^2}}$.<br>(ii) $\\left[\\sin^{-1}(2x-1)\\right]_{3/4}^1=\\sin^{-1}1-\\sin^{-1}\\frac12=\\frac\\pi2-\\frac\\pi6=\\frac\\pi3$.",
-   "course": "Ext 1"
+   "course": "Ext 1",
+   "calculus": true
   },
   {
    "id": "GIR26E1-13b",
@@ -1388,7 +1398,8 @@
    "marks": 3,
    "q": "The region in the first quadrant bounded by the curve $y=2\\tan^{-1}x$ and the $y$-axis, between $y=0$ and $y=\\frac\\pi2$, is rotated through one complete revolution about the $y$-axis. Find the exact volume of the solid of revolution formed.",
    "sol": "$x=\\tan\\frac y2$. $V=\\pi\\int_0^{\\pi/2}\\tan^2\\frac y2\\,dy=\\pi\\int_0^{\\pi/2}\\left(\\sec^2\\frac y2-1\\right)dy=\\pi\\left[2\\tan\\frac y2-y\\right]_0^{\\pi/2}=\\pi\\left(2-\\frac\\pi2\\right)$ cubic units.",
-   "course": "Ext 1"
+   "course": "Ext 1",
+   "calculus": true
   },
   {
    "id": "KIL25E1-12e",
@@ -1401,7 +1412,8 @@
    "marks": 3,
    "q": "The tangent to the curve $y=\\sin^{-1}\\left(\\dfrac{x^2}2\\right)$ is drawn at the point $\\left(1,\\frac\\pi6\\right)$. Find the $y$-intercept of the tangent.",
    "sol": "$y'=\\frac{x}{\\sqrt{1-x^4/4}}$; at $x=1$: $\\frac1{\\sqrt{3/4}}=\\frac2{\\sqrt3}$.<br>$y$-intercept $=\\frac\\pi6-\\frac2{\\sqrt3}=\\frac\\pi6-\\frac{2\\sqrt3}3$.",
-   "course": "Ext 1"
+   "course": "Ext 1",
+   "calculus": true
   },
   {
    "id": "HGHS25E1-12c",
@@ -1414,7 +1426,8 @@
    "marks": 3,
    "q": "Find the equation of the tangent to the curve $y=x\\sin^{-1}x$ at the point $\\left(\\frac12,\\frac\\pi{12}\\right)$. Express your answer in the form $y=mx+c$.",
    "sol": "$y'=\\sin^{-1}x+\\frac x{\\sqrt{1-x^2}}$; at $\\frac12$: $m=\\frac\\pi6+\\frac1{\\sqrt3}$.<br>$c=\\frac\\pi{12}-\\frac12m=-\\frac1{2\\sqrt3}=-\\frac{\\sqrt3}6$.<br>$y=\\left(\\frac\\pi6+\\frac{\\sqrt3}3\\right)x-\\frac{\\sqrt3}6$.",
-   "course": "Ext 1"
+   "course": "Ext 1",
+   "calculus": true
   },
   {
    "id": "BBH24E1-14c",
@@ -1427,7 +1440,8 @@
    "marks": 5,
    "q": "Assume $\\sin^{-1}x$, $\\cos^{-1}x$ and $\\sin^{-1}(2-x)$ are all defined.<br>(i) Show that $\\sin\\left(\\sin^{-1}x-\\cos^{-1}x\\right)=2x^2-1$. <b>[3]</b><br>(ii) Hence solve the equation $\\sin^{-1}x-\\cos^{-1}x=\\sin^{-1}(2-x)$. <b>[2]</b>",
    "sol": "(i) Let $\\alpha=\\sin^{-1}x$, $\\beta=\\cos^{-1}x$. $\\sin(\\alpha-\\beta)=\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta=x\\cdot x-\\sqrt{1-x^2}\\sqrt{1-x^2}=2x^2-1$.<br>(ii) Take sine of both sides: $2x^2-1=2-x\\Rightarrow2x^2+x-3=0\\Rightarrow(2x+3)(x-1)=0$. $x=-\\frac32$ is outside the domain, so $x=1$ (check: $\\frac\\pi2-0=\\frac\\pi2$ ✓).",
-   "course": "Ext 1"
+   "course": "Ext 1",
+   "calculus": false
   },
   {
    "id": "DAN21E1-14c",
@@ -1440,7 +1454,8 @@
    "marks": 9,
    "q": "Given the function $f(x)=\\sin^2x+2\\cos x$:<br>(i) Determine if $y=f(x)$ is odd, even or neither. <b>[2]</b><br>(ii) Show that the $x$-intercepts of $f(x)$ in the domain $-\\pi\\le x\\le\\pi$ are $x=\\pm\\cos^{-1}\\big(1-\\sqrt2\\big)$. <b>[3]</b><br>(iii) Hence or otherwise show that the exact area enclosed by the curve, $-\\cos^{-1}(1-\\sqrt2)\\le x\\le\\cos^{-1}(1-\\sqrt2)$, and the $x$-axis is $\\cos^{-1}\\big(1-\\sqrt2\\big)+\\big(3+\\sqrt2\\big)\\sqrt{2\\sqrt2-2}$. <b>[4]</b>",
    "sol": "(i) $f(-x)=\\sin^2(-x)+2\\cos(-x)=\\sin^2x+2\\cos x=f(x)$, so $f$ is <b>even</b>.<br>(ii) $1-\\cos^2x+2\\cos x=0\\Rightarrow\\cos^2x-2\\cos x-1=0\\Rightarrow\\cos x=1\\pm\\sqrt2$. Since $1+\\sqrt2>1$, only $\\cos x=1-\\sqrt2$ (which is in $[-1,1]$). On $[-\\pi,\\pi]$ that gives $x=\\pm\\cos^{-1}(1-\\sqrt2)$.<br>(iii) Let $a=\\cos^{-1}(1-\\sqrt2)$. $f>0$ between the roots ($f(0)=2$), and $f$ is even, so<br>$A=2\\int_0^a\\left(\\sin^2x+2\\cos x\\right)dx=2\\left[\\tfrac x2-\\tfrac{\\sin2x}4+2\\sin x\\right]_0^a=a-\\sin a\\cos a+4\\sin a=a+\\sin a\\,(4-\\cos a)$.<br>Now $\\cos a=1-\\sqrt2$ and $\\sin a=\\sqrt{1-(1-\\sqrt2)^2}=\\sqrt{1-(3-2\\sqrt2)}=\\sqrt{2\\sqrt2-2}$ (positive, as $0\\lt a\\lt\\pi$), and $4-\\cos a=3+\\sqrt2$.<br>So $A=\\cos^{-1}(1-\\sqrt2)+(3+\\sqrt2)\\sqrt{2\\sqrt2-2}$ ✓ (about $6.02$).",
-   "course": "Ext 1"
+   "course": "Ext 1",
+   "calculus": true
   },
   {
    "id": "NSB26E1-12c",
@@ -1453,7 +1468,8 @@
    "marks": 6,
    "q": "(i) Sketch the graph of $y=2\\cos^{-1}x$, clearly showing all intercepts and endpoints. <b>[1]</b><br>(ii) Find the area bounded by the curve $y=2\\cos^{-1}x$, the $x$-axis and the $y$-axis in the first quadrant. <b>[2]</b><br>(iii) The area in part (ii) is rotated about the $y$-axis. Find the exact volume of the solid formed. <b>[3]</b>",
    "sol": "(i) Domain $[-1,1]$, range $[0,2\\pi]$, decreasing. Endpoints $(-1,2\\pi)$ and $(1,0)$; $y$-intercept $(0,\\pi)$; $x$-intercept $(1,0)$.<br>(ii) Integrate with respect to $y$: $x=\\cos\\frac y2$ for $0\\le y\\le\\pi$. $A=\\int_0^\\pi\\cos\\frac y2\\,dy=\\left[2\\sin\\frac y2\\right]_0^\\pi=2$ square units.<br>(iii) $V=\\pi\\int_0^\\pi\\cos^2\\frac y2\\,dy=\\pi\\int_0^\\pi\\frac{1+\\cos y}2\\,dy=\\pi\\left[\\frac y2+\\frac{\\sin y}2\\right]_0^\\pi=\\frac{\\pi^2}2$ cubic units.",
-   "course": "Ext 1"
+   "course": "Ext 1",
+   "calculus": true
   },
   {
    "id": "CTHS21E1-13d",
@@ -1466,7 +1482,8 @@
    "marks": 6,
    "q": "(i) Find $\\displaystyle\\int\\frac{x}{\\sqrt{1-x^2}}\\,dx$ using the substitution $u=1-x^2$. <b>[2]</b><br>(ii) Differentiate $x\\cos^{-1}x$ with respect to $x$. <b>[2]</b><br>(iii) Hence, find $\\displaystyle\\int\\cos^{-1}x\\,dx$. <b>[2]</b>",
    "sol": "(i) $du=-2x\\,dx$, so $\\int\\frac{x\\,dx}{\\sqrt{1-x^2}}=-\\frac12\\int u^{-1/2}du=-\\sqrt u+C=-\\sqrt{1-x^2}+C$.<br>(ii) Product rule: $\\frac d{dx}\\left(x\\cos^{-1}x\\right)=\\cos^{-1}x-\\frac x{\\sqrt{1-x^2}}$.<br>(iii) Rearranging (ii): $\\cos^{-1}x=\\frac d{dx}\\left(x\\cos^{-1}x\\right)+\\frac x{\\sqrt{1-x^2}}$. Integrate and use (i):<br>$\\int\\cos^{-1}x\\,dx=x\\cos^{-1}x-\\sqrt{1-x^2}+C$.",
-   "course": "Ext 1"
+   "course": "Ext 1",
+   "calculus": true
   },
   {
    "id": "TGS20E1-14c",
@@ -1479,7 +1496,8 @@
    "marks": 5,
    "q": "<i>(Diagram described.)</i> A movie screen $CD$ is vertical, with its base $C$ 2 m directly above a point $B$ on level ground and its top $D$ a further 3 m above $C$. Ms Dunbar sits at a point $A$ on the ground, $x$ metres from $B$. Her viewing angle is $\\theta=\\angle DAC$ radians. Assume $x$ and $\\theta$ are functions of time $t$ (in seconds).<br>(i) Show that $\\theta=\\arctan\\left(\\dfrac5x\\right)-\\arctan\\left(\\dfrac2x\\right)$. <b>[2]</b><br>(ii) If $x$ is increasing at a rate of $3$ m/s, at what rate is the viewing angle $\\theta$ changing when $x=6$ metres? <b>[3]</b>",
    "sol": "(i) In right-angled $\\triangle ABD$, $\\tan\\angle DAB=\\frac{BD}{AB}=\\frac5x$; in $\\triangle ABC$, $\\tan\\angle CAB=\\frac2x$. Both angles are acute, so $\\theta=\\angle DAB-\\angle CAB=\\arctan\\frac5x-\\arctan\\frac2x$.<br>(ii) $\\frac{d}{dx}\\arctan\\frac kx=\\frac1{1+k^2/x^2}\\cdot\\left(-\\frac k{x^2}\\right)=-\\frac k{x^2+k^2}$, so $\\frac{d\\theta}{dx}=-\\frac5{x^2+25}+\\frac2{x^2+4}$.<br>At $x=6$: $-\\frac5{61}+\\frac2{40}=\\frac{-100+61}{1220}=-\\frac{39}{1220}$.<br>$\\frac{d\\theta}{dt}=\\frac{d\\theta}{dx}\\cdot\\frac{dx}{dt}=-\\frac{39}{1220}\\times3=-\\frac{117}{1220}\\approx-0.096$ rad/s. The angle is <b>decreasing</b> at $\\frac{117}{1220}$ rad/s.",
-   "course": "Ext 1"
+   "course": "Ext 1",
+   "calculus": true
   },
   {
    "id": "STHS24E1-14b",
@@ -1492,7 +1510,8 @@
    "marks": 4,
    "q": "Consider the function $f(x)=\\arccos(2x-1)-2\\arccos\\sqrt x+3$ for $0\\le x\\le1$.<br>(i) Show that $f'(x)=0$ for $0\\le x\\le1$. <b>[2]</b><br>(ii) Hence, sketch the graph of $y=f(x)$. <b>[2]</b>",
    "sol": "(i) $\\frac d{dx}\\arccos(2x-1)=-\\frac{2}{\\sqrt{1-(2x-1)^2}}=-\\frac2{\\sqrt{4x-4x^2}}=-\\frac1{\\sqrt{x-x^2}}$.<br>$\\frac d{dx}\\left(-2\\arccos\\sqrt x\\right)=-2\\cdot\\left(-\\frac1{\\sqrt{1-x}}\\right)\\cdot\\frac1{2\\sqrt x}=\\frac1{\\sqrt{x-x^2}}$.<br>They cancel, so $f'(x)=0$ (strictly, for $0\\\\lt x\\\\lt 1$; the derivative isn't defined at the endpoints).<br>(ii) $f$ is constant, so find one value: $f(0)=\\arccos(-1)-2\\arccos0+3=\\pi-\\pi+3=3$ (check $f(1)=0-0+3=3$).<br>The graph is the horizontal segment $y=3$ from $(0,3)$ to $(1,3)$, with closed endpoints.",
-   "course": "Ext 1"
+   "course": "Ext 1",
+   "calculus": true
   },
   {
    "id": "NSG26E1-13b",
@@ -1505,7 +1524,8 @@
    "marks": 4,
    "q": "A particle is moving on the curve with equation $y=2\\arcsin3x$, $-\\frac13\\le x\\le\\frac13$. The particle has coordinates $(x,y)$ at time $t$, where distances are measured in metres and time in seconds.<br>At $t=T$, the $y$ coordinate of the particle is $\\frac13\\pi$ m and the $y$ coordinate is increasing at a rate of $2$ m/s.<br>Find the exact rate at which the $x$ coordinate of the particle is changing at $t=T$.",
    "sol": "At $t=T$: $2\\arcsin3x=\\frac\\pi3\\Rightarrow3x=\\sin\\frac\\pi6=\\frac12\\Rightarrow x=\\frac16$.<br>$\\frac{dy}{dx}=\\frac{2\\cdot3}{\\sqrt{1-9x^2}}=\\frac6{\\sqrt{1-\\frac14}}=\\frac6{\\sqrt3/2}=4\\sqrt3$.<br>$\\frac{dx}{dt}=\\frac{dy/dt}{dy/dx}=\\frac2{4\\sqrt3}=\\frac{\\sqrt3}6$ m/s (increasing).",
-   "course": "Ext 1"
+   "course": "Ext 1",
+   "calculus": true
   },
   {
    "id": "GIR25E1-13b",
@@ -1518,7 +1538,92 @@
    "marks": 3,
    "q": "<i>(Diagram described: the region is the thin sliver between the line and the curve, for $\\frac\\pi4\\le y\\le\\frac\\pi3$.)</i> Find the volume formed when the region between the curve $y=\\tan^{-1}x$ and the lines $y=x$, $y=\\frac\\pi3$ and $y=\\frac\\pi4$ is rotated around the $y$-axis, correct to 2 decimal places.",
    "sol": "Write both as $x$ in terms of $y$: the line is $x=y$ and the curve is $x=\\tan y$. For $\\frac\\pi4\\le y\\le\\frac\\pi3$, $\\tan y\\ge y$, so the curve is the outer radius.<br>$V=\\pi\\int_{\\pi/4}^{\\pi/3}\\left(\\tan^2y-y^2\\right)dy=\\pi\\int_{\\pi/4}^{\\pi/3}\\left(\\sec^2y-1-y^2\\right)dy=\\pi\\left[\\tan y-y-\\frac{y^3}3\\right]_{\\pi/4}^{\\pi/3}$<br>$=\\pi\\left[\\left(\\sqrt3-\\frac\\pi3-\\frac{\\pi^3}{81}\\right)-\\left(1-\\frac\\pi4-\\frac{\\pi^3}{192}\\right)\\right]\\approx0.78$ cubic units.",
-   "course": "Ext 1"
+   "course": "Ext 1",
+   "calculus": true
+  },
+  {
+   "id": "SGS21E1-10",
+   "source": "Sydney Grammar 2021 Ext 1 Trial, MC Q10 (rewritten as short answer)",
+   "field": "Sydney+Grammar+2021+w.+sol",
+   "base": 5338,
+   "qpage": 4,
+   "spage": 5,
+   "topic": "inverse trig",
+   "marks": 1,
+   "q": "Given that $x,y\\ge0$, find an expression for $\\cos\\left(\\tan^{-1}x-\\cos^{-1}y\\right)$ in terms of $x$ and $y$.",
+   "sol": "Let $A=\\tan^{-1}x$ and $B=\\cos^{-1}y$. Since $x,y\\ge0$, both angles are in $[0,\\frac\\pi2]$.<br>Right triangle for $A$: opposite $x$, adjacent $1$, hypotenuse $\\sqrt{1+x^2}$, so $\\cos A=\\frac1{\\sqrt{1+x^2}}$ and $\\sin A=\\frac x{\\sqrt{1+x^2}}$.<br>For $B$: $\\cos B=y$ and $\\sin B=\\sqrt{1-y^2}$.<br>$\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B=\\dfrac{y+x\\sqrt{1-y^2}}{\\sqrt{1+x^2}}$ (option D).",
+   "course": "Ext 1",
+   "calculus": false
+  },
+  {
+   "id": "KIL25E1-1",
+   "source": "Killara 2025 Ext 1 Trial, MC Q1 (rewritten as short answer)",
+   "field": "Killara+2025+w.+sol",
+   "base": 5338,
+   "qpage": 3,
+   "spage": 29,
+   "topic": "inverse trig",
+   "marks": 1,
+   "q": "Find the range of the function $f(x)=\\left|\\arcsin x\\right|+\\arccos x$.",
+   "sol": "Split at $x=0$, using $\\arcsin x+\\arccos x=\\frac\\pi2$.<br>For $0\\le x\\le1$: $f(x)=\\arcsin x+\\arccos x=\\frac\\pi2$ (constant).<br>For $-1\\le x<0$: $f(x)=-\\arcsin x+\\arccos x=-\\arcsin x+\\frac\\pi2-\\arcsin x=\\frac\\pi2-2\\arcsin x$. As $x$ goes from $-1$ up to $0$, $\\arcsin x$ goes from $-\\frac\\pi2$ up to $0$, so $f$ goes from $\\frac{3\\pi}2$ down to $\\frac\\pi2$.<br>Range: $\\left[\\frac\\pi2,\\frac{3\\pi}2\\right]$ (option C).",
+   "course": "Ext 1",
+   "calculus": false
+  },
+  {
+   "id": "NBHS21E1-12a",
+   "source": "Normanhurst Boys 2021 Ext 1 Trial, Q12(a)",
+   "field": "Normanhurst+Boys+2021+w.+sol",
+   "base": 5338,
+   "qpage": 6,
+   "spage": 12,
+   "topic": "inverse trig",
+   "marks": 4,
+   "q": "Consider $f(x)=4\\cos^{-1}\\left(\\dfrac x6\\right)-\\dfrac\\pi2$.<br>(i) State the domain and range of $f(x)$. <b>[2]</b><br>(ii) Hence sketch the graph of $f(x)$. (Do NOT find the $x$-intercepts.) <b>[2]</b>",
+   "sol": "(i) Domain: $-1\\le\\frac x6\\le1\\Rightarrow-6\\le x\\le6$.<br>Range: $\\cos^{-1}$ gives $[0,\\pi]$, so $4\\cos^{-1}(\\cdot)\\in[0,4\\pi]$; subtract $\\frac\\pi2$: $-\\frac\\pi2\\le y\\le\\frac{7\\pi}2$.<br>(ii) A decreasing $\\cos^{-1}$-shaped curve: endpoints $\\left(-6,\\frac{7\\pi}2\\right)$ and $\\left(6,-\\frac\\pi2\\right)$ (both closed), $y$-intercept $4\\cdot\\frac\\pi2-\\frac\\pi2=\\frac{3\\pi}2$, and point of symmetry $\\left(0,\\frac{3\\pi}2\\right)$. It crosses the $x$-axis once, between $x=0$ and $x=6$ (at $x=6\\cos\\frac\\pi8$, though the question says not to find it).",
+   "course": "Ext 1",
+   "calculus": false
+  },
+  {
+   "id": "BAR20E1-11a",
+   "source": "Barker 2020 Ext 1 Trial, Q11(a)",
+   "field": "Barker+2020+w.+sol",
+   "base": 5338,
+   "qpage": 9,
+   "spage": 21,
+   "topic": "inverse trig",
+   "marks": 4,
+   "q": "Consider the function $f(x)=3\\sin^{-1}\\left(\\dfrac x2\\right)$.<br>(i) State the domain and range of $f(x)$. <b>[1]</b><br>(ii) Find and sketch the inverse function $f^{-1}(x)$. <b>[3]</b>",
+   "sol": "(i) Domain $[-2,2]$; range $\\left[-\\frac{3\\pi}2,\\frac{3\\pi}2\\right]$.<br>(ii) Swap $x$ and $y$: $x=3\\sin^{-1}\\frac y2\\Rightarrow\\frac y2=\\sin\\frac x3\\Rightarrow f^{-1}(x)=2\\sin\\frac x3$, with domain $\\left[-\\frac{3\\pi}2,\\frac{3\\pi}2\\right]$ and range $[-2,2]$ (the domain and range swap).<br>Sketch: an increasing piece of a sine curve through the origin, from $\\left(-\\frac{3\\pi}2,-2\\right)$ to $\\left(\\frac{3\\pi}2,2\\right)$, closed endpoints. It's the reflection of $y=f(x)$ in $y=x$.",
+   "course": "Ext 1",
+   "calculus": false
+  },
+  {
+   "id": "PYM23E1-8",
+   "source": "Pymble 2023 Ext 1 Trial, MC Q8 (rewritten as short answer)",
+   "field": "Pymble+2023+w.+sol",
+   "base": 5338,
+   "qpage": 6,
+   "spage": 51,
+   "topic": "inverse trig",
+   "marks": 1,
+   "q": "Simplify $\\sin^{-1}(\\cos\\alpha)$, where $\\dfrac{3\\pi}2<\\alpha<2\\pi$.",
+   "sol": "We need an angle $\\beta\\in\\left[-\\frac\\pi2,\\frac\\pi2\\right]$ with $\\sin\\beta=\\cos\\alpha$.<br>Try $\\beta=\\alpha-\\frac{3\\pi}2$: $\\sin\\left(\\alpha-\\frac{3\\pi}2\\right)=\\sin\\alpha\\cos\\frac{3\\pi}2-\\cos\\alpha\\sin\\frac{3\\pi}2=\\cos\\alpha$ ✓, and $0<\\alpha-\\frac{3\\pi}2<\\frac\\pi2$, so it's in the range ✓.<br>So $\\sin^{-1}(\\cos\\alpha)=\\alpha-\\frac{3\\pi}2$ (option D). Trap: $2\\pi-\\alpha$ is in range too, but $\\sin(2\\pi-\\alpha)=-\\sin\\alpha$, not $\\cos\\alpha$.",
+   "course": "Ext 1",
+   "calculus": false
+  },
+  {
+   "id": "NG25E1-13c",
+   "source": "Newcastle Grammar 2025 Ext 1 Trial, Q13(c)",
+   "field": "Newcastle+Grammar+2025+w.+sol",
+   "base": 5338,
+   "qpage": 11,
+   "spage": 12,
+   "topic": "inverse trig",
+   "marks": 2,
+   "q": "Find the exact value of $\\sin\\left(2\\arctan\\left(\\dfrac35\\right)\\right)$, showing all working.",
+   "sol": "Let $\\theta=\\arctan\\frac35$, so $\\tan\\theta=\\frac35$ with $0<\\theta<\\frac\\pi2$.<br>Triangle: opposite $3$, adjacent $5$, hypotenuse $\\sqrt{34}$, so $\\sin\\theta=\\frac3{\\sqrt{34}}$ and $\\cos\\theta=\\frac5{\\sqrt{34}}$.<br>$\\sin2\\theta=2\\sin\\theta\\cos\\theta=\\frac{30}{34}=\\frac{15}{17}$.<br>(Or with the $t$-formula: $\\sin2\\theta=\\frac{2\\tan\\theta}{1+\\tan^2\\theta}=\\frac{6/5}{34/25}=\\frac{15}{17}$.)",
+   "course": "Ext 1",
+   "calculus": false
   }
  ]
 }
