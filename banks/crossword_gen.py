@@ -4,8 +4,18 @@ random.seed(seed)
 top=[w for w in wordfreq.top_n_list('en',12000) if w.isalpha() and w.isascii()]
 import os
 bad=set(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"crossword_bad_words.txt")).read().split())
+try:
+    from english_words import get_english_words_set as _g
+    _W2=_g(['web2'],lower=False)
+    def _common(w):
+        for b in (w, w[:-1] if w.endswith('s') else None, w[:-2] if w.endswith(('ed','es')) else None, w[:-1] if w.endswith('d') else None):
+            if b and b in _W2 and b.capitalize() not in _W2: return True
+        return False
+except Exception:
+    _common=lambda w: True
+top=[w for w in top if _common(w)]
 W4=[w.upper() for w in top if len(w)==4 and w not in bad]
-W5=[w.upper() for w in top if len(w)==5]
+W5=[w.upper() for w in top if len(w)==5 and w not in bad]
 S4=set(W4);S5=set(W5)
 from collections import defaultdict
 def prefixes(ws):
