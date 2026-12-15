@@ -1,0 +1,790 @@
+[
+{
+"id": "G-miquel-1",
+"s": "G",
+"pri": 1,
+"title": "Miquel's theorem (triangle)",
+"focus": "Points on the three sides; the three circles through a vertex and its two adjacent points share a common point.",
+"isl": [
+"2019 G8"
+]
+},
+{
+"id": "N-lte-odd",
+"s": "N",
+"pri": 1,
+"title": "Lifting the exponent (odd p)",
+"focus": "v_p(a^n - b^n) = v_p(a-b) + v_p(n) for odd p | a-b, p ∤ ab; plus the a^n+b^n version for odd n.",
+"isl": [
+"2017 N4",
+"2019 N1",
+"2021 N5",
+"2022 N4"
+]
+},
+{
+"id": "G-miquel-2",
+"s": "G",
+"pri": 1,
+"title": "Miquel point of a complete quadrilateral",
+"focus": "Four lines, four triangles: their four circumcircles pass through one point M.",
+"isl": [
+"2018 G4",
+"2018 G7",
+"2020 G6",
+"2020 G7",
+"2021 G4",
+"2022 G4",
+"2024 G1"
+]
+},
+{
+"id": "A-cs-engel",
+"s": "A",
+"pri": 1,
+"title": "Cauchy–Schwarz in Engel form (Titu)",
+"focus": "Σ x_i²/y_i ≥ (Σx_i)²/Σy_i; when to multiply up to create it.",
+"isl": [
+"2016 A8",
+"2019 A2",
+"2023 A3",
+"2024 A2"
+]
+},
+{
+"id": "N-qr-minus1",
+"s": "N",
+"pri": 1,
+"title": "Primes dividing x² + 1 (and x² + y²)",
+"focus": "−1 is a QR mod odd p iff p ≡ 1 (mod 4); so p ≡ 3 (mod 4) and p | x²+y² forces p | x, p | y.",
+"isl": [
+"2017 N8",
+"2020 N2",
+"2022 N8"
+]
+},
+{
+"id": "G-spiral-1",
+"s": "G",
+"pri": 1,
+"title": "Where the spiral similarity centre is",
+"focus": "If lines AC and BD meet at X, the centre of the spiral similarity sending A→C, B→D is the second intersection of circles (XAB) and (XCD); the same point sends A→B, C→D.",
+"isl": [
+"2016 G5",
+"2019 G6",
+"2022 G4",
+"2023 G6",
+"2024 G1",
+"2024 G8"
+]
+},
+{
+"id": "C-expect-1",
+"s": "C",
+"pri": 1,
+"title": "Linearity of expectation: existence by averaging",
+"focus": "If the average of a count over a random choice is > k, some choice gives > k; indicator variables need no independence.",
+"isl": [
+"2021 A5",
+"2023 A1",
+"2024 N6"
+]
+},
+{
+"id": "G-miquel-3",
+"s": "G",
+"pri": 1,
+"title": "The Miquel point is a spiral centre",
+"focus": "The Miquel point of lines AB, CD, AD, BC is the centre of the spiral similarity sending AB to DC (and AD to BC).",
+"isl": [
+"2019 G6",
+"2024 G1",
+"2024 G7",
+"2024 G8"
+]
+},
+{
+"id": "N-order",
+"s": "N",
+"pri": 1,
+"title": "Multiplicative order",
+"focus": "a^n ≡ 1 (mod m) iff ord_m(a) | n; ord_p(a) | p−1; the prime q | a^p−1 with q ∤ a−1 has q ≡ 1 (mod p).",
+"isl": [
+"2017 N4",
+"2017 N5",
+"2020 N4",
+"2022 N4"
+]
+},
+{
+"id": "G-arc-incex",
+"s": "G",
+"pri": 1,
+"title": "Incentre–excentre lemma",
+"focus": "AI meets the circumcircle again at M: MB = MC = MI = MI_A.",
+"isl": [
+"2016 G4",
+"2021 G2",
+"2024 G7",
+"2024 G8"
+]
+},
+{
+"id": "A-wamgm",
+"s": "A",
+"pri": 1,
+"title": "Weighted AM–GM",
+"focus": "Σ w_i x_i ≥ ∏ x_i^{w_i} for weights summing to 1; choosing the weights to hit the equality case.",
+"isl": [
+"2020 A4",
+"2024 A3"
+]
+},
+{
+"id": "G-ceva",
+"s": "G",
+"pri": 1,
+"title": "Ceva's theorem and trig Ceva",
+"focus": "Cevians concur iff product of ratios = 1; the sine form for cevians defined by angles.",
+"isl": [
+"2023 G8",
+"2024 G8"
+]
+},
+{
+"id": "N-qr-euler",
+"s": "N",
+"pri": 1,
+"title": "Quadratic residues and Euler's criterion",
+"focus": "a^{(p−1)/2} ≡ (a/p); exactly (p−1)/2 nonzero residues; product of two non-residues is a residue.",
+"isl": [
+"2017 N8",
+"2020 N2",
+"2024 N6",
+"2025 N8"
+]
+},
+{
+"id": "G-spiral-2",
+"s": "G",
+"pri": 1,
+"title": "The rotating secant lemma",
+"focus": "Two circles meet at A and X; a line through X meets them again at B and C. Then triangle ABC has a fixed shape (A is the spiral centre B → C).",
+"isl": [
+"2021 G4",
+"2021 G8"
+]
+},
+{
+"id": "C-double-1",
+"s": "C",
+"pri": 1,
+"title": "Double counting (incidences)",
+"focus": "Count pairs (x, y) with x related to y in two ways; the creative step is choosing what to count.",
+"isl": [
+"2016 C4",
+"2021 C7"
+]
+},
+{
+"id": "G-menelaus",
+"s": "G",
+"pri": 1,
+"title": "Menelaus' theorem",
+"focus": "A transversal meets the sides of ABC at D, E, F: (BD/DC)(CE/EA)(AF/FB) = −1 (signed).",
+"isl": [
+"2019 G6",
+"2023 G6",
+"2025 G6"
+]
+},
+{
+"id": "G-miquel-4",
+"s": "G",
+"pri": 1,
+"title": "Miquel point of a cyclic quadrilateral",
+"focus": "For cyclic ABCD with E = AB∩CD, F = AD∩BC, P = AC∩BD: the Miquel point M lies on EF, OM ⊥ EF, and M is the inverse of P in the circumcircle (O, P, M collinear).",
+"isl": [
+"2024 G6",
+"2024 G7"
+]
+},
+{
+"id": "N-crt",
+"s": "N",
+"pri": 1,
+"title": "Chinese remainder theorem as a construction tool",
+"focus": "Choose a number with prescribed residues modulo coprime moduli, e.g. to make many consecutive values each divisible by a different prime.",
+"isl": [
+"2016 N3",
+"2019 N7",
+"2021 N8",
+"2025 N6"
+]
+},
+{
+"id": "G-harmonic-1",
+"s": "G",
+"pri": 1,
+"title": "The Ceva–Menelaus harmonic bundle",
+"focus": "Cevians AD, BE, CF concur and EF meets BC at X: then (B, C; D, X) = −1.",
+"isl": [
+"2019 G6",
+"2024 G4",
+"2024 G7"
+]
+},
+{
+"id": "A-tri-ineq",
+"s": "A",
+"pri": 1,
+"title": "Triangle inequality in unexpected places",
+"focus": "|a−b| ≤ |a−N| + |N−b| telescoped around a cycle; polygon/path length bounds; roots of polynomials.",
+"isl": [
+"2021 G6",
+"2023 A5",
+"2025 A8"
+]
+},
+{
+"id": "G-sine-ratio",
+"s": "G",
+"pri": 1,
+"title": "The ratio lemma (sine rule on a cevian)",
+"focus": "D on BC: BD/DC = (AB·sin∠BAD)/(AC·sin∠DAC).",
+"isl": [
+"2019 G4",
+"2021 G5",
+"2023 G5"
+]
+},
+{
+"id": "N-lte-2",
+"s": "N",
+"pri": 1,
+"title": "Lifting the exponent for p = 2",
+"focus": "For odd a, b and even n: v_2(a^n − b^n) = v_2(a−b) + v_2(a+b) + v_2(n) − 1.",
+"isl": [
+"2025 N7"
+]
+},
+{
+"id": "G-miquel-5",
+"s": "G",
+"pri": 1,
+"title": "Miquel's theorem with a moving point",
+"focus": "Fix a triangle and a direction: as one point moves, the Miquel point stays fixed, giving fixed-point and concyclicity results.",
+"isl": [
+"2022 G5",
+"2018 G7"
+]
+},
+{
+"id": "G-pascal",
+"s": "G",
+"pri": 1,
+"title": "Pascal's theorem (and degenerate hexagons)",
+"focus": "Hexagon inscribed in a conic: opposite sides meet on a line; repeated vertices mean tangents (AABBCC).",
+"isl": [
+"2021 G1",
+"2021 G5",
+"2025 G6"
+]
+},
+{
+"id": "A-cauchy-fe",
+"s": "A",
+"pri": 1,
+"title": "Cauchy's functional equation",
+"focus": "f(x+y) = f(x)+f(y) plus any of monotone / bounded on an interval / continuous ⇒ f(x) = cx; over ℤ or ℚ no extra condition.",
+"isl": [
+"2016 A7",
+"2019 A1",
+"2020 N5"
+]
+},
+{
+"id": "N-gcd-pow",
+"s": "N",
+"pri": 2,
+"title": "gcd(a^m − 1, a^n − 1) = a^gcd(m,n) − 1",
+"focus": "Euclid's algorithm on exponents; corollary: 2^p − 1 for distinct primes are coprime.",
+"isl": [
+"2020 N4"
+]
+},
+{
+"id": "G-spiral-3",
+"s": "G",
+"pri": 2,
+"title": "Spiral similarities come in pairs",
+"focus": "The centre sending AB to CD also sends AC to BD; so a similar-triangle pair always gives a second one.",
+"isl": [
+"2024 G8",
+"2023 G6"
+]
+},
+{
+"id": "G-harmonic-2",
+"s": "G",
+"pri": 2,
+"title": "Harmonic quadrilaterals and symmedians",
+"focus": "For a point A on a circle, the tangents at B, C meet on line AD iff ABDC is harmonic; then AD is the A-symmedian.",
+"isl": [
+"2020 G6",
+"2019 G7"
+]
+},
+{
+"id": "G-arc-shooting",
+"s": "G",
+"pri": 2,
+"title": "The shooting lemma",
+"focus": "M is the midpoint of arc BC; a line through M meets BC at D and the circle again at E: MB² = MD·ME, and (BDE) is tangent to MB.",
+"isl": [
+"2016 G6",
+"2023 G6"
+]
+},
+{
+"id": "A-cs",
+"s": "A",
+"pri": 2,
+"title": "Cauchy–Schwarz (standard form)",
+"focus": "(Σa_i²)(Σb_i²) ≥ (Σa_ib_i)²; the equality case tells you which weights to choose.",
+"isl": [
+"2016 A8",
+"2019 N6"
+]
+},
+{
+"id": "N-qr-recip",
+"s": "N",
+"pri": 2,
+"title": "Quadratic reciprocity and the 2-rule",
+"focus": "(p/q)(q/p) = (−1)^{(p−1)(q−1)/4}; (2/p) = 1 iff p ≡ ±1 (mod 8).",
+"isl": [
+"2022 N8"
+]
+},
+{
+"id": "G-desargues",
+"s": "G",
+"pri": 2,
+"title": "Desargues' theorem",
+"focus": "Two triangles are perspective from a point iff perspective from a line; parallel sides = perspective from the line at infinity.",
+"isl": [
+"2016 G1",
+"2022 G5",
+"2025 G3"
+]
+},
+{
+"id": "N-vieta-jump",
+"s": "N",
+"pri": 2,
+"title": "Vieta jumping",
+"focus": "Treat a symmetric Diophantine equation as a quadratic in x; replace x by the other root (sum/product of roots) to descend.",
+"isl": [
+"2016 N5",
+"2017 N6",
+"2019 N8",
+"2019 A6"
+]
+},
+{
+"id": "G-isogonal-1",
+"s": "G",
+"pri": 2,
+"title": "AO and AH are isogonal",
+"focus": "In triangle ABC the altitude and the circumradius from A are reflections in the angle bisector; generalises to isogonal conjugates (H ↔ O).",
+"isl": [
+"2017 G7",
+"2023 G5"
+]
+},
+{
+"id": "C-expect-2",
+"s": "C",
+"pri": 2,
+"title": "Linearity of expectation: counting by indicators",
+"focus": "Expected number of fixed points, records, monochromatic sets; compute E by summing probabilities, even when the events depend on each other.",
+"isl": []
+},
+{
+"id": "G-angle-bisector",
+"s": "G",
+"pri": 2,
+"title": "Angle bisector theorem (internal and external) and its converse",
+"focus": "BD/DC = AB/AC; external bisector divides externally; converse proves a line is a bisector.",
+"isl": [
+"2016 G1",
+"2019 G6",
+"2024 G2"
+]
+},
+{
+"id": "G-tangent-lengths",
+"s": "G",
+"pri": 2,
+"title": "Tangent lengths from the incircle and excircles",
+"focus": "Incircle touches BC at D with BD = s−b; A-excircle touches at D' with BD' = s−c; so the midpoint of BC is the midpoint of DD'.",
+"isl": [
+"2018 G3",
+"2022 G6",
+"2024 G2"
+]
+},
+{
+"id": "G-mixtilinear-1",
+"s": "G",
+"pri": 2,
+"title": "Mixtilinear incircle: the touch chord passes through I",
+"focus": "The A-mixtilinear incircle touches AB, AC at K, L; the midpoint of KL is the incentre I.",
+"isl": [
+"2016 G2"
+]
+},
+{
+"id": "N-zsig",
+"s": "N",
+"pri": 2,
+"title": "Zsigmondy's theorem",
+"focus": "a^n − b^n has a prime divisor not dividing a^k − b^k for k < n, except (2,1,6), n = 2 with a+b a power of 2.",
+"isl": [
+"2022 N4"
+]
+},
+{
+"id": "A-bernoulli",
+"s": "A",
+"pri": 2,
+"title": "Bernoulli's inequality",
+"focus": "(1+x)^r ≥ 1+rx for x ≥ −1, r ≥ 1 (reverse for 0 ≤ r ≤ 1); quick bounds on powers.",
+"isl": [
+"2017 A1",
+"2021 A3",
+"2021 A7",
+"2022 A4"
+]
+},
+{
+"id": "G-pappus",
+"s": "G",
+"pri": 2,
+"title": "Pappus' theorem",
+"focus": "A, B, C on one line, A', B', C' on another: AB'∩A'B, AC'∩A'C, BC'∩B'C are collinear.",
+"isl": [
+"2019 G3"
+]
+},
+{
+"id": "N-bezout",
+"s": "N",
+"pri": 2,
+"title": "Bézout's lemma and the Frobenius number",
+"focus": "gcd(a,b) = ax+by; all integers ≥ (a−1)(b−1) are non-negative combinations when gcd = 1.",
+"isl": [
+"2017 N7",
+"2025 A6"
+]
+},
+{
+"id": "G-miquel-6",
+"s": "G",
+"pri": 2,
+"title": "Miquel point: circumcentres are concyclic",
+"focus": "The circumcentres of the four triangles of a complete quadrilateral and the Miquel point lie on one circle.",
+"isl": []
+},
+{
+"id": "A-jensen",
+"s": "A",
+"pri": 2,
+"title": "Jensen's inequality",
+"focus": "Convex f: f(mean) ≤ mean of f; check convexity on the right interval, split into convex/concave pieces.",
+"isl": [
+"2016 A1",
+"2024 A3"
+]
+},
+{
+"id": "G-brianchon",
+"s": "G",
+"pri": 2,
+"title": "Brianchon's theorem",
+"focus": "Hexagon circumscribed about a conic: the three main diagonals concur; degenerate tangent-point versions.",
+"isl": [
+"2017 G1",
+"2021 G8",
+"2022 G6"
+]
+},
+{
+"id": "N-pell",
+"s": "N",
+"pri": 2,
+"title": "Pell equations",
+"focus": "x² − dy² = 1 has infinitely many solutions generated by the fundamental one; ±1 versions; using them to build infinite families.",
+"isl": [
+"2016 N5",
+"2019 N6"
+]
+},
+{
+"id": "G-harmonic-3",
+"s": "G",
+"pri": 2,
+"title": "Harmonic division and midpoints",
+"focus": "(A, B; C, D) = −1 and M the midpoint of AB ⇒ MA² = MC·MD and DA·DB = DC·DM.",
+"isl": [
+"2016 G6",
+"2019 G6"
+]
+},
+{
+"id": "C-euler-formula",
+"s": "C",
+"pri": 2,
+"title": "Euler's formula V − E + F = 2",
+"focus": "For connected planar graphs; consequences E ≤ 3V − 6; counting regions of arrangements.",
+"isl": [
+"2018 C7",
+"2025 C8"
+]
+},
+{
+"id": "A-roots-unity",
+"s": "A",
+"pri": 2,
+"title": "Roots-of-unity filter",
+"focus": "Σ_{k≡r (mod m)} a_k via averaging P(ω^j); also factorisations like x² + xy + y² over ω.",
+"isl": [
+"2019 A5",
+"2025 A5"
+]
+},
+{
+"id": "N-sum-two-squares",
+"s": "N",
+"pri": 2,
+"title": "Sums of two squares",
+"focus": "n is a sum of two squares iff primes ≡ 3 (mod 4) appear to even powers; each prime ≡ 1 (mod 4) is one, essentially uniquely.",
+"isl": [
+"2018 N5",
+"2022 N8"
+]
+},
+{
+"id": "G-sine-chord",
+"s": "G",
+"pri": 2,
+"title": "Extended sine rule for chords",
+"focus": "Any chord XY of a circle of radius R has XY = 2R·sin(inscribed angle on XY); compare lengths across circles.",
+"isl": [
+"2019 G2"
+]
+},
+{
+"id": "A-vieta",
+"s": "A",
+"pri": 2,
+"title": "Vieta's formulas",
+"focus": "Elementary symmetric sums of roots from coefficients; integrality and sign arguments.",
+"isl": [
+"2019 N8",
+"2022 N7",
+"2025 A1"
+]
+},
+{
+"id": "C-euler-circuit",
+"s": "C",
+"pri": 2,
+"title": "Euler circuits",
+"focus": "A connected graph has an Euler circuit iff every degree is even; use it to orient edges with in = out, or pair things up.",
+"isl": [
+"2020 C6",
+"2023 C4"
+]
+},
+{
+"id": "G-isogonal-2",
+"s": "G",
+"pri": 2,
+"title": "Isogonal conjugates",
+"focus": "The reflections of AP, BP, CP in the bisectors concur at P*; pedal circles of P and P* coincide.",
+"isl": [
+"2018 G6",
+"2021 G7",
+"2023 G8"
+]
+},
+{
+"id": "N-euler-thm",
+"s": "N",
+"pri": 2,
+"title": "Euler's theorem",
+"focus": "a^φ(n) ≡ 1 (mod n) for gcd(a,n) = 1; picking exponents ≡ −1 (mod φ) to invert.",
+"isl": [
+"2024 N4"
+]
+},
+{
+"id": "G-mixtilinear-2",
+"s": "G",
+"pri": 2,
+"title": "Mixtilinear touch point and the arc midpoint",
+"focus": "The A-mixtilinear touch point T: line TI passes through the midpoint of arc BAC; AT and the A-excircle touch point line are isogonal.",
+"isl": [
+"2019 G7"
+]
+},
+{
+"id": "A-ivt",
+"s": "A",
+"pri": 2,
+"title": "Intermediate value theorem (and discrete IVT)",
+"focus": "Continuous sign change ⇒ root; integer sequences moving by ±1 hit every value in between.",
+"isl": [
+"2020 A5",
+"2025 C3"
+]
+},
+{
+"id": "N-poly-ab",
+"s": "N",
+"pri": 2,
+"title": "a − b divides P(a) − P(b)",
+"focus": "For integer-coefficient P; makes P(n) mod a periodic and kills constant-ish conditions.",
+"isl": [
+"2021 N8",
+"2016 N1"
+]
+},
+{
+"id": "G-butterfly",
+"s": "G",
+"pri": 3,
+"title": "Butterfly theorem",
+"focus": "M the midpoint of chord PQ; chords AB, CD through M; AD and BC meet PQ at X, Y with M the midpoint of XY.",
+"isl": [
+"2016 G2"
+]
+},
+{
+"id": "C-erdos-szekeres",
+"s": "C",
+"pri": 3,
+"title": "Erdős–Szekeres",
+"focus": "Any sequence of more than (r−1)(s−1) distinct numbers has an increasing subsequence of length r or a decreasing one of length s.",
+"isl": [
+"2019 N6"
+]
+},
+{
+"id": "N-lucas",
+"s": "N",
+"pri": 3,
+"title": "Lucas' theorem",
+"focus": "C(m, n) mod p is the product of C(m_i, n_i) over base-p digits; C(m,n) odd iff n's binary digits ⊆ m's.",
+"isl": [
+"2019 N5"
+]
+},
+{
+"id": "A-karamata",
+"s": "A",
+"pri": 3,
+"title": "Karamata (majorization)",
+"focus": "If (x) majorizes (y) and f is convex then Σf(x_i) ≥ Σf(y_i); smoothing arguments.",
+"isl": [
+"2023 C5"
+]
+},
+{
+"id": "N-rational-root",
+"s": "N",
+"pri": 3,
+"title": "Rational root theorem",
+"focus": "P(p/q) = 0 in lowest terms ⇒ p | a_0, q | a_n, and (qx − p) | P(x) over ℤ; plug in x = 1 or other integers.",
+"isl": [
+"2021 N4"
+]
+},
+{
+"id": "A-gauss-lemma",
+"s": "A",
+"pri": 3,
+"title": "Gauss's lemma (polynomials)",
+"focus": "A product of primitive polynomials is primitive, so factoring over ℚ = factoring over ℤ.",
+"isl": [
+"2025 A5"
+]
+},
+{
+"id": "A-binomial",
+"s": "A",
+"pri": 3,
+"title": "Binomial identities (Vandermonde, hockey stick, unimodality)",
+"focus": "Σ C(m,k)C(n,r−k) = C(m+n,r); Σ C(i,k) = C(n+1,k+1); the middle coefficient is largest.",
+"isl": [
+"2017 A1",
+"2019 C1"
+]
+},
+{
+"id": "C-beatty",
+"s": "C",
+"pri": 3,
+"title": "Beatty's theorem",
+"focus": "1/α + 1/β = 1 with α, β irrational > 1 ⇒ ⌊nα⌋ and ⌊nβ⌋ partition the positive integers.",
+"isl": [
+"2019 N6",
+"2025 A7"
+]
+},
+{
+"id": "N-pnt",
+"s": "N",
+"pri": 3,
+"title": "The prime number theorem and its cheap cousins",
+"focus": "π(x) ~ x/log x; Bertrand; Σ1/p diverges; C(2n, n) bounds give elementary estimates.",
+"isl": [
+"2019 N7",
+"2020 N6"
+]
+},
+{
+"id": "G-heron",
+"s": "G",
+"pri": 3,
+"title": "Heron's formula",
+"focus": "Area² = s(s−a)(s−b)(s−c); with s−a etc. as tangent lengths x, y, z: Area² = (x+y+z)xyz.",
+"isl": [
+"2018 G3"
+]
+},
+{
+"id": "G-desargues-inv",
+"s": "G",
+"pri": 3,
+"title": "Desargues' involution theorem",
+"focus": "A line meets the conics through four points in pairs of an involution.",
+"isl": [
+"2022 G7"
+]
+},
+{
+"id": "N-divisors",
+"s": "N",
+"pri": 3,
+"title": "Divisor-count and divisor-sum formulas",
+"focus": "τ(n) = ∏(e_i+1), σ(n) = ∏(p^{e+1}−1)/(p−1); both multiplicative.",
+"isl": [
+"2016 C2",
+"2016 N2",
+"2018 N1"
+]
+}
+]

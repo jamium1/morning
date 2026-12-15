@@ -97,6 +97,17 @@ details.stim summary{cursor:pointer;color:var(--soft);font-size:14px;margin-top:
 .sq .co{position:absolute;font-size:9px;color:rgba(0,0,0,.45)}
 .chessside{flex:1;min-width:220px;font-size:15px;line-height:1.5}
 .prompt{font-size:16px;line-height:1.5;margin:0 0 10px}
+/* theorem */
+.thm{padding:16px 18px;border:1px solid var(--hair);border-radius:12px;background:var(--cell)}
+.thm .k{font-size:12px;color:var(--soft);text-transform:uppercase;letter-spacing:.05em}
+.thm .tt{font-family:"Fraunces",Georgia,serif;font-size:21px;font-weight:600;margin:4px 0 10px;line-height:1.25}
+.thm .st{font-size:16px;line-height:1.6}
+.thm figure{margin:14px 0 4px;text-align:center;color:var(--ink)}.thm figure svg{display:block;margin:0 auto;height:auto}
+.thm figcaption{font-size:13px;color:var(--soft);margin-top:6px;line-height:1.45}
+.thm h4{font-size:13px;font-weight:600;color:var(--soft);text-transform:uppercase;letter-spacing:.05em;margin:18px 0 6px}
+.thm ul{margin:0;padding-left:20px;font-size:15px;line-height:1.55}.thm li{margin:4px 0}
+.thm details{margin-top:12px;font-size:15px;line-height:1.55}.thm summary{cursor:pointer;color:var(--soft);font-size:14px}
+.thm .try{margin-top:16px;padding:12px 14px;border-left:3px solid var(--clay);background:var(--wash);font-size:15px;line-height:1.55}
 @media (max-width:640px){
  .wrap{padding:26px 18px}h1{font-size:30px}
  .acts{grid-template-columns:1fr}.act{padding:10px 0}.act+.act{border-left:none;border-top:1px solid var(--hair)}
@@ -126,6 +137,7 @@ details.stim summary{cursor:pointer;color:var(--soft);font-size:14px;margin-top:
   <h2 id="comingH">Coming up</h2><div class="timeline" id="coming"></div>
   <h2 id="newsH">News</h2><div id="news"></div>
   <h2 id="revH">Revision</h2><p class="note" id="revIntro"></p><div id="rev"></div>
+  <h2 id="thmH">Theorem of the day</h2><div id="thm"></div>
   <h2 id="chessH">Chess puzzle</h2><div id="chess"></div>
   <h2>Mini crossword</h2>
   <div class="puz"><div><div class="grid" id="grid"></div>
@@ -304,6 +316,19 @@ async function weather(fallback){const box=$('wx');try{
   box.appendChild(days);box.appendChild(el('p','wx-foot',`Sunrise ${hm(Dd.sunrise[0])} · sunset ${hm(Dd.sunset[0])} · live from Open-Meteo, updated ${hm(C.time)}`));
  }catch(e){box.innerHTML='';box.appendChild(el('p','note',fallback||'The live forecast couldn’t load.'))}}
 
+function theorem(T){const box=$('thm');if(!T){$('thmH').style.display='none';return}
+  const c=el('div','thm');c.appendChild(el('div','k',[T.subject,T.series].filter(Boolean).join(' · ')));
+  const tt=el('div','tt');tt.innerHTML=T.title||'';c.appendChild(tt);
+  const st=el('div','st');st.innerHTML=T.statement||'';c.appendChild(st);
+  if(T.diagram){const fg=el('figure');fg.innerHTML=T.diagram;if(T.caption)fg.appendChild(el('figcaption',null,T.caption));c.appendChild(fg)}
+  if(T.proof){const d=el('details');d.appendChild(el('summary',null,'Why it’s true'));const p=el('div');p.innerHTML=T.proof;d.appendChild(p);c.appendChild(d)}
+  const list=(h,a,f)=>{if(!(a||[]).length)return;c.appendChild(el('h4',null,h));const u=el('ul');a.forEach(x=>{const li=el('li');li.innerHTML=f?f(x):x;u.appendChild(li)});c.appendChild(u)};
+  list('How to spot it',T.spot);list('How to use it',T.inspire);
+  list('In the shortlist',T.seen,x=>'<b>'+x.ref+'</b>: '+x.how);
+  if(T.try){const t=el('div','try');const q=el('div');q.innerHTML='<b>Try it.</b> '+T.try.q;t.appendChild(q);
+    const a=el('div','ans html');a.innerHTML=T.try.a;const b=el('button','btn ghost','Show answer');b.style.marginTop='8px';
+    b.onclick=()=>{const on=a.style.display==='block';a.style.display=on?'none':'block';b.textContent=on?'Show answer':'Hide answer'};t.appendChild(b);t.appendChild(a);c.appendChild(t)}
+  box.appendChild(c);math(box)}
 function render(D){
   DATA=D;$('dateLine').textContent=D.date_line||'';$('headline').textContent=D.headline||'';terrain(D.terrain);
   const A=$('acts');(D.acts||[]).forEach(a=>{const d=el('div','act');d.appendChild(el('b',null,a.time));d.appendChild(el('p',null,a.text));A.appendChild(d)});
@@ -318,6 +343,7 @@ function render(D){
   (R.blocks||[]).forEach(b=>{const sec=el('div','exam');const h=el('div','exam-h');h.appendChild(el('b',null,b.subject));h.appendChild(el('span',null,b.exam_label||''));sec.appendChild(h);
     (b.questions||[]).forEach(q=>sec.appendChild(question(q)));RV.appendChild(sec)});
   if(!(R.blocks||[]).length){$('revH').style.display='none'}
+  theorem(D.theorem);
   chess(D.chess);
   if(D.puzzle)crossword(D.puzzle);
   $('jprompt').textContent=D.journal_prompt||'';
