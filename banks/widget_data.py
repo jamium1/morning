@@ -29,7 +29,7 @@ def short(txt, n=40):
         cand = (out + ' · ' + q) if out else q
         if len(cand) <= n: out = cand
         else: break
-    return out or txt[:n].rsplit(' ', 1)[0]
+    return (out or txt[:n].rsplit(' ', 1)[0]).rstrip(' ,;:·–')
 coming = [{"day": c['d'][:7], "what": short(c['text'])} for c in d.get("coming", [])][:2]
 out = {"at": datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
        "date": d['date_iso'], "headline": d['headline'][:110], "ridge": ridge[:12],
