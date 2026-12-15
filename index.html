@@ -97,6 +97,7 @@ details.stim summary{cursor:pointer;color:var(--soft);font-size:14px;margin-top:
 .sq .co{position:absolute;font-size:9px;color:rgba(0,0,0,.45)}
 .chessside{flex:1;min-width:220px;font-size:15px;line-height:1.5}
 .prompt{font-size:16px;line-height:1.5;margin:0 0 10px}
+h2[data-done="1"]::after{content:' ✓';color:var(--clay)}
 /* theorem */
 .thm{padding:16px 18px;border:1px solid var(--hair);border-radius:12px;background:var(--cell)}
 .thm .k{font-size:12px;color:var(--soft);text-transform:uppercase;letter-spacing:.05em}
@@ -240,7 +241,7 @@ function chess(C){
   const wrap=el('div','chesswrap');const board=el('div','board');const side=el('div','chessside');
   const info=el('p',null);info.innerHTML=`<b>${esc(C.title||'Puzzle')}</b>`;side.appendChild(info);
   const status=el('p','note',(me==='w'?'White':'Black')+' to move. Tap a piece, then its square.');side.appendChild(status);
-  const row=el('div','row');const hint=el('button','btn ghost','Hint');const sol=el('button','btn ghost','Show solution');const reset=el('button','btn ghost','Reset');row.append(hint,sol,reset);side.appendChild(row);
+  const row=el('div','row');const hint=el('button','btn ghost','Hint');const sol=el('button','btn ghost','Show solution');const undo=el('button','btn ghost','Undo move');const reset=el('button','btn ghost','Reset');row.append(hint,sol,undo,reset);side.appendChild(row);
   const meta=el('p','note');const u=safeUrl(C.url);meta.appendChild(document.createTextNode(C.date_label||''));if(u){meta.appendChild(document.createTextNode(' '));const a=el('a','src','on chess.com');a.href=u;meta.appendChild(a)}side.appendChild(meta);
   wrap.append(board,side);root.appendChild(wrap);
   const G={wk:'♔',wq:'♕',wr:'♖',wb:'♗',wn:'♘',wp:'♙',bk:'♚',bq:'♛',br:'♜',bb:'♝',bn:'♞',bp:'♟'};
@@ -259,7 +260,9 @@ function chess(C){
     if(p&&p.color===me){sel=sq;draw()}}
   hint.onclick=()=>{const want=moves[idx];if(!want)return;const tmp=new Chess(g.fen());const mv=tmp.move(want);if(mv){sel=mv.from;draw();status.textContent='Look at the highlighted piece.'}};
   sol.onclick=()=>{status.textContent='Solution: '+moves.join(' ')};
+  undo.onclick=()=>{if(!idx){status.textContent='Nothing to undo.';return}const target=idx%2===0?idx-2:idx-1;while(idx>Math.max(target,0)){g.undo();idx--}sel=null;last=null;done=false;draw();status.textContent='Your move.'};
   reset.onclick=()=>{g.load(C.fen);idx=0;sel=null;last=null;done=false;draw();status.textContent=(me==='w'?'White':'Black')+' to move.'};
+  doneButton(side,'chess',(DATA.date_iso||'')+':chess','Chess puzzle: '+(C.title||''));
   draw();
 }
 function crossword(PZ){
@@ -316,6 +319,12 @@ async function weather(fallback){const box=$('wx');try{
   box.appendChild(days);box.appendChild(el('p','wx-foot',`Sunrise ${hm(Dd.sunrise[0])} · sunset ${hm(Dd.sunset[0])} · live from Open-Meteo, updated ${hm(C.time)}`));
  }catch(e){box.innerHTML='';box.appendChild(el('p','note',fallback||'The live forecast couldn’t load.'))}}
 
+function doneButton(parent,kind,qid,label){const k='jm-done-'+(DATA.date_iso||'')+'-'+kind;let on=false;try{on=localStorage.getItem(k)==='1'}catch(e){}
+  const row=el('div','row');const b=el('button','btn','Mark as done');const u=el('button','btn ghost','Mark not done');const fb=el('span','note');row.append(b,u,fb);parent.appendChild(row);
+  const show=()=>{b.textContent=on?'Done ✓':'Mark as done';b.disabled=on;u.style.display=on?'':'none';const h=$(kind==='chess'?'chessH':'thmH');if(h)h.dataset.done=on?'1':''};
+  b.onclick=()=>{on=true;try{localStorage.setItem(k,'1')}catch(e){}show();if(DATA.log)logSave(qid,'Marked done: '+label,fb,'Logged as done ✓');else fb.textContent='Saved on this device.'};
+  u.onclick=()=>{on=false;try{localStorage.removeItem(k)}catch(e){}show();if(DATA.log)logSave(qid,'Unmarked as done: '+label,fb,'Undone ✓');else fb.textContent=''};
+  show()}
 function theorem(T){const box=$('thm');if(!T){$('thmH').style.display='none';return}
   const c=el('div','thm');c.appendChild(el('div','k',[T.subject,T.series].filter(Boolean).join(' · ')));
   const tt=el('div','tt');tt.innerHTML=T.title||'';c.appendChild(tt);
@@ -328,6 +337,7 @@ function theorem(T){const box=$('thm');if(!T){$('thmH').style.display='none';ret
   if(T.try){const t=el('div','try');const q=el('div');q.innerHTML='<b>Try it.</b> '+T.try.q;t.appendChild(q);
     const a=el('div','ans html');a.innerHTML=T.try.a;const b=el('button','btn ghost','Show answer');b.style.marginTop='8px';
     b.onclick=()=>{const on=a.style.display==='block';a.style.display=on?'none':'block';b.textContent=on?'Show answer':'Hide answer'};t.appendChild(b);t.appendChild(a);c.appendChild(t)}
+  doneButton(c,'thm',(DATA.date_iso||'')+':theorem-'+(T.id||''),'Theorem of the day: '+(T.title||'').replace(/<[^>]+>|\$/g,''));
   box.appendChild(c);math(box)}
 function render(D){
   DATA=D;$('dateLine').textContent=D.date_line||'';$('headline').textContent=D.headline||'';terrain(D.terrain);
