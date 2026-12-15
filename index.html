@@ -140,7 +140,7 @@ h2[data-done="1"]::after{content:' ✓';color:var(--clay)}
   <h2 id="revH">Revision</h2><p class="note" id="revIntro"></p><div id="rev"></div>
   <h2 id="thmH">Theorem of the day</h2><div id="thm"></div>
   <h2 id="chessH">Chess puzzle</h2><div id="chess"></div>
-  <h2>Mini crossword</h2>
+  <h2 id="cwH">Mini crossword</h2>
   <div class="puz"><div><div class="grid" id="grid"></div>
     <div class="row"><button class="btn" id="check">Check</button><button class="btn ghost" id="reveal">Reveal</button><span id="timer">0:00</span><span id="msg"></span></div></div>
     <div class="clues" id="clues"></div></div>
@@ -321,7 +321,7 @@ async function weather(fallback){const box=$('wx');try{
 
 function doneButton(parent,kind,qid,label){const k='jm-done-'+(DATA.date_iso||'')+'-'+kind;let on=false;try{on=localStorage.getItem(k)==='1'}catch(e){}
   const row=el('div','row');const b=el('button','btn','Mark as done');const u=el('button','btn ghost','Mark not done');const fb=el('span','note');row.append(b,u,fb);parent.appendChild(row);
-  const show=()=>{b.textContent=on?'Done ✓':'Mark as done';b.disabled=on;u.style.display=on?'':'none';const h=$(kind==='chess'?'chessH':'thmH');if(h)h.dataset.done=on?'1':''};
+  const show=()=>{b.textContent=on?'Done ✓':'Mark as done';b.disabled=on;u.style.display=on?'':'none';const h=$({chess:'chessH',thm:'thmH',cw:'cwH'}[kind]);if(h)h.dataset.done=on?'1':''};
   b.onclick=()=>{on=true;try{localStorage.setItem(k,'1')}catch(e){}show();if(DATA.log)logSave(qid,'Marked done: '+label,fb,'Logged as done ✓');else fb.textContent='Saved on this device.'};
   u.onclick=()=>{on=false;try{localStorage.removeItem(k)}catch(e){}show();if(DATA.log)logSave(qid,'Unmarked as done: '+label,fb,'Undone ✓');else fb.textContent=''};
   show()}
@@ -355,7 +355,7 @@ function render(D){
   if(!(R.blocks||[]).length){$('revH').style.display='none'}
   theorem(D.theorem);
   chess(D.chess);
-  if(D.puzzle)crossword(D.puzzle);
+  if(D.puzzle){crossword(D.puzzle);doneButton($('grid').closest('.puz').parentNode.insertBefore(el('div'),$('grid').closest('.puz').nextSibling),'cw',(DATA.date_iso||'')+':crossword','Mini crossword')}
   $('jprompt').textContent=D.journal_prompt||'';
   const j=$('journal'),k='jamie-journal-'+(D.date_iso||'');try{j.value=localStorage.getItem(k)||''}catch(e){}
   j.addEventListener('input',()=>{try{localStorage.setItem(k,j.value);$('jnote').textContent='Saved on this device.'}catch(e){}});
