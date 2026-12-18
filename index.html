@@ -242,7 +242,7 @@ function chess(C){
   const info=el('p',null);info.innerHTML=`<b>${esc(C.title||'Puzzle')}</b>`;side.appendChild(info);
   const status=el('p','note',(me==='w'?'White':'Black')+' to move. Tap a piece, then its square.');side.appendChild(status);
   const row=el('div','row');const hint=el('button','btn ghost','Hint');const sol=el('button','btn ghost','Show solution');const undo=el('button','btn ghost','Undo move');const reset=el('button','btn ghost','Reset');row.append(hint,sol,undo,reset);side.appendChild(row);
-  const meta=el('p','note');const u=safeUrl(C.url);meta.appendChild(document.createTextNode(C.date_label||''));if(u){meta.appendChild(document.createTextNode(' '));const a=el('a','src','on chess.com');a.href=u;meta.appendChild(a)}side.appendChild(meta);
+  const meta=el('p','note');const u=safeUrl(C.url);meta.appendChild(document.createTextNode(C.date_label||''));if(u){meta.appendChild(document.createTextNode(' '));const a=el('a','src',C.link_text||'on chess.com');a.href=u;meta.appendChild(a)}side.appendChild(meta);
   wrap.append(board,side);root.appendChild(wrap);
   const G={wk:'♔',wq:'♕',wr:'♖',wb:'♗',wn:'♘',wp:'♙',bk:'♚',bq:'♛',br:'♜',bb:'♝',bn:'♞',bp:'♟'};
   const files='abcdefgh';
