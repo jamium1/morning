@@ -13,6 +13,13 @@ Q = json.load(open(os.path.join(H, 'theorem_queue.json')))
 BP = os.path.join(H, 'theorem_bank.json')
 B = json.load(open(BP)) if os.path.exists(BP) else {}
 d = json.load(open(sys.argv[1]))
+# Hold: banks/theorem_hold.json = {"dates": ["YYYY-MM-DD", ...]} keeps the current theorem
+# for those edition dates (Jamie asks for this when he hasn't had time to read it).
+HP = os.path.join(H, 'theorem_hold.json')
+hold = json.load(open(HP)).get('dates', []) if os.path.exists(HP) else []
+if d.get('date_iso') in hold and d.get('theorem'):
+    print('HELD', d['theorem'].get('id'), '| keeping the current theorem for', d['date_iso'])
+    sys.exit(0)
 used = d.setdefault('used', {}).setdefault('theorems', [])
 last = used[-1][0] if used else ''
 todo = [q for q in Q if q['id'] not in used]
