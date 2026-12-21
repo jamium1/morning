@@ -87,3 +87,12 @@ Jamie is in mainland China from Tue 22 Dec 2026 (flight CX100) to Sun 3 Jan 2027
 - Send Jamie a push notification (PushNotification tool, load via ToolSearch) with one short line, e.g. "Morning, Jamie: school till 3:05, Ext 2 + Latin in 5 days. 3 Ext 2 Qs, Latin lines and a chess puzzle are ready" (UPDATE: "Updated: 5 new questions in place of the ones you did; 8 untouched ones kept"). If anything failed and the Daily Paper wasn't pushed, the line says so and names the step. Never include a chess result.
 - Scheduling (DAILY mode, at the end): call list_triggers. If no enabled one-off "Daily Paper" task bound to THIS chat (persistent_session_id session_01TKbmkG5fWY5Qb4xwL8imhY, created by send_later) is due to fire again (ignore repeating tasks that start fresh sessions: they cannot build the paper), schedule the next run with send_later from this chat: at = the next 21:07 in [Australia/Sydney] that is still ahead, name "Daily Paper", message "Daily Paper run: follow /home/claude/morning/RUNBOOK.md in DAILY mode.", initiation "human_schedule". Do this even if the build failed, so the chain never breaks.
 - Do not create, edit or delete anything else: no calendar, slides, doc, Gmail or artifact changes, no sheet changes beyond step 8, no repo changes beyond data.enc.json and deliberate bank updates.
+
+
+## China trip mode (Jamie, 22 Dec 2026: "keep it going every day")
+- Keep building EVERY night through the trip (Wed 23 Dec → Mon 4 Jan). Book the next run each night as usual.
+- During trip days (23 Dec – 3 Jan) drop the Revision section (saving answers needs Google, blocked in China); keep theorem, chess, crossword, journal.
+- Read the trip spreadsheet "Trip to China 2026-27" (1c2as_1recBx0-hVnRyurx0DihMpTKp_RBBYQ3qY05_M) alongside Calendar/Slides/Gantt. Use its Chinese "Itinerary" tab for each day's city, plan and hotel (translate to English on the page); it is more detailed than the "English Itinerary" tab, which lists different cities for 28 Dec – 2 Jan (Changsha/Zhangjiajie vs Guilin/Yangshuo) — trust the Chinese tab.
+- Weather section: the city he's in that day (from the itinerary), not Sydney. Today section: that day's itinerary plan + any train times in its notes column.
+- Return flight is CX161 (not CX111): departs Hong Kong Sun 3 Jan 21:25 HKT (= 00:25 Mon 4 Jan Sydney), lands Sydney Mon 4 Jan 09:35 AEDT (verified against airpaz/flightstats schedules). The rest of the family flies CX111 on 8 Jan. Calendar and Slides now say CX161.
+- Mon 4 Jan edition: welcome home; ASI coach to Canberra Tue 5 Jan 10 AM.
